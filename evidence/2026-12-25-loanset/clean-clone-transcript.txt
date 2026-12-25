@@ -1,0 +1,17 @@
+Clean-clone verification transcript
+$ git clone pack17 /tmp/pack17-clone
+$ cd /tmp/pack17-clone && git rev-parse HEAD
+a3509e7ed392c5307f5e84a7e63ce68d7b3acf31
+$ python3 evidence/2026-12-25-loanset/harness/model.py > /tmp/pack17-clone.json
+$ cmp /tmp/pack17-clone.json evidence/2026-12-25-loanset/logs/harness.json
+harness JSON byte-identical
+$ cd evidence/2026-12-25-loanset && sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+clean-clone-transcript.txt: OK
+Harness: 49/49 PASS
+digest: 991bc31788562a2226d1b8414f959812a6e539b554af24001548a3fcddd8a522
