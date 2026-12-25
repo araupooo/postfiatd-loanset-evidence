@@ -1,0 +1,331 @@
+{
+  "cases": [
+    {
+      "actual": [
+        80,
+        137
+      ],
+      "case": "tx_format_type80_delegatable_required_fields",
+      "expected": [
+        80,
+        137
+      ],
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "flags_overpayment_and_universal_allowed",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID_FLAG",
+      "case": "flags_other_bit_invalid",
+      "expected": "temINVALID_FLAG",
+      "pass": true
+    },
+    {
+      "actual": "temDISABLED",
+      "case": "feature_lending_off_disabled",
+      "expected": "temDISABLED",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SIGNER",
+      "case": "preflight_inner_batch_no_counterparty",
+      "expected": "temBAD_SIGNER",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SIGNER",
+      "case": "preflight_no_counterparty_signature",
+      "expected": "temBAD_SIGNER",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SIGNER",
+      "case": "preflight_counterparty_sig_bad_key",
+      "expected": "temBAD_SIGNER",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_data_too_long",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_negative_service_fee",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_principal_zero",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_origination_fee_above_principal",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_interest_rate_above_max",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_overpayment_fee_above_max",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_late_rate_above_max",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_close_rate_above_max",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_overpayment_rate_above_max",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_payment_total_zero",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_interval_below_minimum",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_grace_above_interval",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_grace_below_default",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "temINVALID",
+      "case": "preflight_zero_broker_id",
+      "expected": "temINVALID",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preflight_defaults_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SIGNER",
+      "case": "checksign_base_failure_passthrough",
+      "expected": "temBAD_SIGNER",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SIGNER",
+      "case": "checksign_no_counter_signer",
+      "expected": "temBAD_SIGNER",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "checksign_counterparty_no_signature_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SIGNER",
+      "case": "checksign_counterparty_bad_signature",
+      "expected": "temBAD_SIGNER",
+      "pass": true
+    },
+    {
+      "actual": 10,
+      "case": "basefee_no_counterparty_signature",
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "actual": 20,
+      "case": "basefee_single_counterparty_signer",
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "actual": 40,
+      "case": "basefee_three_multisigners",
+      "expected": 40,
+      "pass": true
+    },
+    {
+      "actual": "tecKILLED",
+      "case": "preclaim_grace_overflow_killed",
+      "expected": "tecKILLED",
+      "pass": true
+    },
+    {
+      "actual": "tecKILLED",
+      "case": "preclaim_interval_overflow_killed",
+      "expected": "tecKILLED",
+      "pass": true
+    },
+    {
+      "actual": "tecKILLED",
+      "case": "preclaim_schedule_overflow_killed",
+      "expected": "tecKILLED",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_ENTRY",
+      "case": "preclaim_broker_missing",
+      "expected": "tecNO_ENTRY",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_PERMISSION",
+      "case": "preclaim_neither_party_is_broker_owner",
+      "expected": "tecNO_PERMISSION",
+      "pass": true
+    },
+    {
+      "actual": "terNO_ACCOUNT",
+      "case": "preclaim_borrower_missing",
+      "expected": "terNO_ACCOUNT",
+      "pass": true
+    },
+    {
+      "actual": "tecLIMIT_EXCEEDED",
+      "case": "preclaim_vault_at_maximum",
+      "expected": "tecLIMIT_EXCEEDED",
+      "pass": true
+    },
+    {
+      "actual": "tecPRECISION_LOSS",
+      "case": "preclaim_value_precision_loss",
+      "expected": "tecPRECISION_LOSS",
+      "pass": true
+    },
+    {
+      "actual": "tecFROZEN",
+      "case": "preclaim_vault_pseudo_frozen",
+      "expected": "tecFROZEN",
+      "pass": true
+    },
+    {
+      "actual": "tecFROZEN",
+      "case": "preclaim_borrower_frozen",
+      "expected": "tecFROZEN",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "preclaim_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "tecINSUFFICIENT_FUNDS",
+      "case": "apply_insufficient_vault_available",
+      "expected": "tecINSUFFICIENT_FUNDS",
+      "pass": true
+    },
+    {
+      "actual": "tecLIMIT_EXCEEDED",
+      "case": "apply_interest_exceeds_vault_maximum",
+      "expected": "tecLIMIT_EXCEEDED",
+      "pass": true
+    },
+    {
+      "actual": "tecPRECISION_LOSS",
+      "case": "apply_unrounded_value_precision_loss",
+      "expected": "tecPRECISION_LOSS",
+      "pass": true
+    },
+    {
+      "actual": "tecLIMIT_EXCEEDED",
+      "case": "apply_debt_above_broker_maximum",
+      "expected": "tecLIMIT_EXCEEDED",
+      "pass": true
+    },
+    {
+      "actual": "tecINSUFFICIENT_FUNDS",
+      "case": "apply_insufficient_cover",
+      "expected": "tecINSUFFICIENT_FUNDS",
+      "pass": true
+    },
+    {
+      "actual": "tecINSUFFICIENT_RESERVE",
+      "case": "apply_insufficient_reserve",
+      "expected": "tecINSUFFICIENT_RESERVE",
+      "pass": true
+    },
+    {
+      "actual": "tecMAX_SEQUENCE_REACHED",
+      "case": "apply_sequence_rollover",
+      "expected": "tecMAX_SEQUENCE_REACHED",
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        900,
+        100,
+        1000060,
+        3
+      ],
+      "case": "apply_success_split_and_state",
+      "expected": [
+        "tesSUCCESS",
+        900,
+        100,
+        1000060,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        -1000,
+        50,
+        1050,
+        8
+      ],
+      "case": "apply_success_vault_and_debt_deltas",
+      "expected": [
+        -1000,
+        50,
+        1050,
+        8
+      ],
+      "pass": true
+    }
+  ],
+  "digest": "991bc31788562a2226d1b8414f959812a6e539b554af24001548a3fcddd8a522",
+  "overall_pass": true,
+  "passed": 49,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 49
+}
